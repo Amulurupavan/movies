@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movies</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+<header>
+<h1>🎬 Movies Hub</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="movies.html">Movies</a>
+</nav>
+</header>
+
+<section class="center">
+
+<h2>Select Platform</h2>
+
+<div class="movie-buttons">
+<button class="movie-btn telegram" onclick="goTelegram()">📲 Telegram Movies</button>
+<button class="movie-btn terabox" onclick="goTeraBox()">☁️ TeraBox Movies</button>
+</div>
+
+</section>
+<section class="center">
+
+<h2>Select Language / Type</h2>
+
+<button class="tg-btn">Telugu Movies</button> <button class="tg-btn">Tamil Movies</button> <button class="tg-btn">Hindi Movies</button> <button class="tg-btn">Web Series</button> <button class="tg-btn">4K Movies</button> <button class="tg-btn">Download</button> <button class="tg-btn">Watch Now</button>
+
+
+</section>
+<section class="search-box">
+<input type="text" id="search" placeholder="Search movie name..." onkeyup="searchMovie()">
+</section>
+<div class="movies-container">
+
+<div class="movie-card" onclick="openSalaar()">
+    <img src="images/salaar.jpg" alt="Salaar">
+    <h3>Salaar (2023)</h3>
+</div>
+
+<div class="movie-card" onclick="openLeo()">
+    <img src="images/leo.jpg" alt="Leo">
+    <h3>Leo (2023)</h3>
+</div>
+
+
+</div>
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

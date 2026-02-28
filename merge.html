@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Merge PDF</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- PDF LIBRARY -->
+
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+
+<script src="pdf-tools.js"></script>
+
+</head>
+
+<body class="tool-page">
+
+<div class="pdf-hero">
+
+<h1 id="toolTitle">PDF Tool</h1>
+<p class="subtitle">Upload your file and process instantly</p>
+
+<div class="upload-area" id="dropArea">
+
+
+<input type="file" id="fileInput" style="display:none">
+<button type="button" class="choose-btn" onclick="document.getElementById('fileInput').click()">
+📁 Choose files
+</button>
+<p class="drop-text">...or drag & drop files here</p>
+
+<p id="fileName"></p>
+
+
+</div>
+
+<button class="process-btn" id="processBtn">Process</button>
+
+<p id="pdfStatus"></p>
+
+<br>
+<a href="index.html" class="back-btn">⬅ Back to Home</a>
+
+
+<hr class="info-divider">
+
+<div class="tool-info">
+
+<h2>How to Merge PDF Files</h2>
+<ol>
+<li>Click the <b>Choose files</b> button.</li>
+<li>Select two or more PDF files from your device.</li>
+<li>Press <b>Merge & Download</b>.</li>
+<li>Your combined PDF will automatically download.</li>
+</ol>
+
+<h3>About Merge PDF Tool</h3>
+<p>
+This tool allows you to combine multiple PDF documents into a single file.
+It works directly in your browser, so your files are never uploaded to any server.
+Your documents remain completely private and secure.
+</p>
+
+<h3>Why Use This Tool?</h3>
+<ul>
+<li>Combine scanned pages into one PDF</li>
+<li>Merge project reports or assignments</li>
+<li>Attach multiple documents into a single file</li>
+<li>No registration required</li>
+</ul>
+<div class="faq-section">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h4>Are my files uploaded to a server?</h4>
+<p>No. All processing happens directly in your browser. Your files never leave your device.</p>
+</div>
+
+<div class="faq-item">
+<h4>Is there any file size limit?</h4>
+<p>There is no fixed limit, but very large PDFs (100MB+) may slow down your browser.</p>
+</div>
+
+<div class="faq-item">
+<h4>Do merged PDFs lose quality?</h4>
+<p>No. The merge process combines pages without changing the original quality.</p>
+</div>
+
+<div class="faq-item">
+<h4>Do I need to install software?</h4>
+<p>No installation required. This tool works completely online in your browser.</p>
+</div>
+
+</div>
+
+
+</div>
+</div>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+
+<script src="pdf-tools.js"></script>
+
+</body>
+
+</body>
+</html>

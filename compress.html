@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Compress PDF</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="tool-page">
+
+<div class="pdf-hero">
+
+<h1>🗜 Compress PDF</h1>
+<p class="subtitle">Reduce PDF size</p>
+
+<div class="upload-area">
+<input type="file" id="fileInput" accept="application/pdf" style="display:none">
+
+<button class="choose-btn" onclick="document.getElementById('fileInput').click()">
+📁 Choose PDF
+</button>
+
+<p id="fileName"></p>
+</div>
+
+<button class="process-btn" onclick="compressPDF()">
+Compress & Download
+</button>
+
+<p id="pdfStatus"></p>
+
+<br>
+<a href="index.html" class="back-btn">⬅ Back to Home</a>
+<hr class="info-divider">
+
+<div class="tool-info">
+
+<h2>How to Compress PDF</h2>
+<ol>
+<li>Click <b>Choose files</b>.</li>
+<li>Select the PDF file.</li>
+<li>Press <b>Compress & Download</b>.</li>
+<li>The reduced size PDF will download automatically.</li>
+</ol>
+
+<h3>About PDF Compression</h3>
+<p>
+This tool reduces the file size of your PDF document while keeping the quality readable.
+It is useful for email attachments, website uploads, and online applications.
+All processing happens inside your browser to ensure privacy.
+</p>
+
+<h3>Benefits</h3>
+<ul>
+<li>Smaller file size</li>
+<li>Faster sharing</li>
+<li>Email attachment ready</li>
+<li>No watermark</li>
+</ul>
+<div class="faq-section">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h4>How does compression work?</h4>
+<p>The tool optimizes internal PDF objects to reduce file size.</p>
+</div>
+
+<div class="faq-item">
+<h4>Will text become blurry?</h4>
+<p>No. Text remains clear and readable after compression.</p>
+</div>
+
+<div class="faq-item">
+<h4>Is it safe to use?</h4>
+<p>Yes. Files are processed locally in your browser and not uploaded.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+document.getElementById("fileInput").addEventListener("change",function(){
+if(this.files.length>0){
+document.getElementById("fileName").innerText=this.files[0].name;
+}
+});
+</script>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="pdf-tools.js"></script>
+
+</body>
+</html>

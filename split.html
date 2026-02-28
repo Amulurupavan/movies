@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Split PDF</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="tool-page">
+
+<div class="pdf-hero">
+
+<h1>📄 Split PDF</h1>
+<p class="subtitle">Extract first page from your PDF instantly</p>
+
+<div class="upload-area">
+<input type="file" id="fileInput" accept="application/pdf" style="display:none">
+
+<button class="choose-btn" onclick="document.getElementById('fileInput').click()">
+📁 Choose File
+</button>
+
+<p id="fileName"></p>
+</div>
+
+<button class="process-btn" onclick="splitPDF()">
+Split & Download
+</button>
+
+<p id="pdfStatus"></p>
+
+<br>
+<a href="index.html" class="back-btn">⬅ Back to Home</a>
+<hr class="info-divider">
+
+<div class="tool-info">
+
+<h2>How to Split PDF</h2>
+<ol>
+<li>Click <b>Choose files</b>.</li>
+<li>Select the PDF you want to split.</li>
+<li>Click <b>Split & Download</b>.</li>
+<li>The first page of the PDF will download instantly.</li>
+</ol>
+
+<h3>About Split PDF Tool</h3>
+<p>
+The Split PDF tool extracts pages from a PDF document. Currently it extracts the
+first page and downloads it as a separate PDF file. Processing happens locally
+inside your browser, so your files remain secure.
+</p>
+
+<h3>Common Uses</h3>
+<ul>
+<li>Extract cover page from documents</li>
+<li>Share only first page of report</li>
+<li>Remove unwanted pages</li>
+<li>Quick document separation</li>
+</ul>
+<div class="faq-section">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h4>Which pages can be extracted?</h4>
+<p>Currently the tool extracts the first page of your PDF instantly.</p>
+</div>
+
+<div class="faq-item">
+<h4>Is my PDF stored online?</h4>
+<p>No. Your file stays on your device and is never uploaded anywhere.</p>
+</div>
+
+<div class="faq-item">
+<h4>Can I split large PDFs?</h4>
+<p>Yes, but extremely large files may take longer depending on your computer performance.</p>
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<script>
+document.getElementById("fileInput").addEventListener("change",function(){
+if(this.files.length>0){
+document.getElementById("fileName").innerText=this.files[0].name;
+}
+});
+</script>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="pdf-tools.js"></script>
+</body>
+</html>

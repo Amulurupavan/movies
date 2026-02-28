@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Tools & Movies Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background:url('bg.png') center/cover no-repeat;">
+
+<header>
+<h1>🔥 Ultimate Tools & Movies Hub</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="#" onclick="openWithAd('tools.html')">Tools</a>
+<a href="#" onclick="openWithAd('movies.html')">Movies</a>
+</nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+<div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1>All Movies & Useful Tools in One Place</h1>
+        <p>Download Movies • Online Tools • Useful Resources</p>
+
+        <div class="hero-buttons">
+            <a href="movies.html" class="btn primary">Explore Movies</a>
+            <a href="tools.html" class="btn secondary">Open Tools</a>
+        </div>
+    </div>
+</section>
+
+<!-- TOP AD SECTION -->
+<section class="ad-section">
+
+    <h2>Advertisement</h2>
+
+    <div class="ad-card">
+        <div class="ad-image-box">
+            <img src="ad-1.jpg" class="ad-slide active">
+            <img src="ad-2.jpg" class="ad-slide">
+            <img src="ad-3.avif" class="ad-slide">
+            <img src="ad-4.webp" class="ad-slide">
+             <img src="ad-5.jpg" class="ad-slide">
+        </div>
+    </div>
+
+</section>
+
+
+<!-- MOVIE HIGHLIGHT SECTION -->
+<section class="movie-highlight">
+<h2>🎬 Movie Section</h2>
+<p>Latest Movies & Trailers</p>
+<button onclick="openMovies()">Movies</button>
+</section>
+
+<!-- PDF TOOLS SECTION -->
+<section class="pdf-tools">
+
+<h2>📄 PDF Tools</h2>
+
+<div class="pdf-buttons">
+<a href="merge.html" class="pdf-btn">Merge PDF</a>
+<a href="split.html" class="pdf-btn">Split PDF</a>
+<a href="image-pdf.html" class="pdf-btn">Image → PDF</a>
+<a href="compress.html" class="pdf-btn">Compress PDF</a>
+</div>
+
+</section>
+
+<!-- DAILY UPDATES SECTION -->
+<section class="daily-section">
+<h2>📊 Daily Updates</h2>
+
+<div class="daily-grid">
+
+<div class="daily-card" onclick="openNews()">
+<div class="icon">📰</div>
+<h3>Latest News</h3>
+<p>Breaking headlines & updates</p>
+</div>
+
+<div class="daily-card" onclick="openCricket()">
+<div class="icon">🏏</div>
+<h3>Live Cricket</h3>
+<p>Live scores & match updates</p>
+</div>
+
+<div class="daily-card" onclick="openGold()">
+<div class="icon">🥇</div>
+<h3>Gold Rate</h3>
+<p>Today’s gold price in India</p>
+</div>
+
+<div class="daily-card" onclick="openCurrency()">
+<div class="icon">💱</div>
+<h3>Currency</h3>
+<p>Live exchange rates</p>
+</div>
+
+<div class="daily-card" onclick="openCompare()">
+<div class="icon">🛒</div>
+<h3>Price Compare</h3>
+<p>Amazon vs Flipkart</p>
+</div>
+
+</div>
+</section>
+<!-- INFORMATION SECTION -->
+<section class="info-section">
+
+<h2 class="info-title">Information</h2>
+
+<div class="info-container">
+
+    <div class="info-box">
+        <div class="icon">🛠️</div>
+        <h3>Extensive tools collection</h3>
+        <p>Multiple tools and resources available. Everything in one website.</p>
+    </div>
+
+    <div class="info-box">
+        <div class="icon">👌</div>
+        <h3>Easy to use</h3>
+        <p>Simple and beginner friendly interface for everyone.</p>
+    </div>
+
+    <div class="info-box">
+        <div class="icon">🔒</div>
+        <h3>Safety is important</h3>
+        <p>Your privacy is protected and no personal data is stored.</p>
+    </div>
+
+    <div class="info-box">
+        <div class="icon">🌐</div>
+        <h3>No installation necessary</h3>
+        <p>Works directly in browser without downloading any software.</p>
+    </div>
+
+    <div class="info-box">
+        <div class="icon">💻</div>
+        <h3>Supports all devices</h3>
+        <p>Mobile, tablet and computer compatible responsive website.</p>
+    </div>
+
+    <div class="info-box">
+        <div class="icon">⚡</div>
+        <h3>Saves your resources</h3>
+        <p>Fast loading optimized performance website.</p>
+    </div>
+
+    <div class="info-box">
+        <div class="icon">💰</div>
+        <h3>100% free of charge</h3>
+        <p>All services are completely free to use.</p>
+    </div>
+
+    <div class="info-box">
+        <div class="icon">♾️</div>
+        <h3>No limits</h3>
+        <p>Use anytime without daily usage restrictions.</p>
+    </div>
+
+    <div class="info-box">
+        <div class="icon">📡</div>
+        <h3>Online & Offline</h3>
+        <p>Works online and offline for better experience.</p>
+    </div>
+
+</div>
+</section>
+<!-- FOOTER AD -->
+<section class="ad-section">
+    <h3>Advertisement</h3>
+<div class="ad-box">
+<footer class="footer-ad">
+    <img src="ad-6.jpg" class="footer-banner">
+</footer>
+</div>
+</section>
+
+<footer>
+    <footer style="text-align:center; padding:20px; background:#111; color:white;">
+<a href="privacy.html" style="color:#4dd0e1;">Privacy Policy</a> |
+<a href="terms.html" style="color:#4dd0e1;">Terms & Conditions</a>
+</footer>
+<p>© 2026 Ultimate Tools Hub</p>
+</footer>
+<!-- PDF TOOL POPUP -->
+<div id="toolModal" class="tool-modal">
+
+<div class="tool-box">
+<p id="pdfStatus" class="pdf-status"></p>
+<span class="close-btn" onclick="closeTool()">✖</span>
+
+<!-- MERGE -->
+<div id="mergeTool" class="tool-content">
+<h3>Merge PDFs</h3>
+<input type="file" id="mergeFiles" multiple accept="application/pdf">
+<button onclick="mergePDF()">Merge & Download</button>
+</div>
+
+<!-- SPLIT -->
+<div id="splitTool" class="tool-content">
+<h3>Split PDF (First Page)</h3>
+<input type="file" id="splitFile" accept="application/pdf">
+<button onclick="splitPDF()">Split & Download</button>
+</div>
+
+<!-- IMAGE TO PDF -->
+<div id="imgpdfTool" class="tool-content">
+<h3>Image to PDF</h3>
+<input type="file" id="imgToPdf" accept="image/*">
+<button onclick="imageToPDF()">Convert</button>
+</div>
+
+<!-- COMPRESS -->
+<div id="compressTool" class="tool-content">
+<h3>Compress PDF</h3>
+<input type="file" id="compressFile" accept="application/pdf">
+<button onclick="compressPDF()">Compress & Download</button>
+</div>
+
+</div>
+</div>
+
+
+<!-- PDF LIBRARIES -->
+<script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+<script src="pdf-tools.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>

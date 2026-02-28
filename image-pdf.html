@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Image to PDF</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="tool-page">
+
+<div class="pdf-hero">
+
+<h1>🖼 Image to PDF</h1>
+<p class="subtitle">Convert image into PDF</p>
+
+<div class="upload-area">
+<input type="file" id="fileInput" accept="image/*" style="display:none">
+
+<button class="choose-btn" onclick="document.getElementById('fileInput').click()">
+📁 Choose Image
+</button>
+
+<p id="fileName"></p>
+</div>
+
+<button class="process-btn" onclick="imageToPDF()">
+Convert & Download
+</button>
+
+<p id="pdfStatus"></p>
+
+<br>
+<a href="index.html" class="back-btn">⬅ Back to Home</a>
+<hr class="info-divider">
+
+<div class="tool-info">
+
+<h2>How to Convert Image to PDF</h2>
+<ol>
+<li>Click <b>Choose files</b>.</li>
+<li>Select a JPG or PNG image.</li>
+<li>Click <b>Convert & Download</b>.</li>
+<li>Your image will be converted to PDF automatically.</li>
+</ol>
+
+<h3>About Image to PDF Converter</h3>
+<p>
+This tool converts image files into PDF format instantly. You can convert scanned
+documents, photos, notes, or screenshots into a printable PDF document.
+Everything runs locally in your browser without uploading your files.
+</p>
+
+<h3>Supported Formats</h3>
+<ul>
+<li>JPG / JPEG</li>
+<li>PNG</li>
+<li>Mobile camera photos</li>
+<li>Scanned documents</li>
+</ul>
+<div class="faq-section">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h4>Which image formats are supported?</h4>
+<p>JPG, JPEG and PNG images are supported.</p>
+</div>
+
+<div class="faq-item">
+<h4>Does image quality reduce?</h4>
+<p>No. The image is embedded into PDF without noticeable quality loss.</p>
+</div>
+
+<div class="faq-item">
+<h4>Can I convert mobile photos?</h4>
+<p>Yes, photos taken from your phone camera can be converted to PDF easily.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+document.getElementById("fileInput").addEventListener("change",function(){
+if(this.files.length>0){
+document.getElementById("fileName").innerText=this.files[0].name;
+}
+});
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="pdf-tools.js"></script>
+</body>
+</html>

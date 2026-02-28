@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advertisement</title>
+
+<style>
+body{
+background:#000;
+color:white;
+text-align:center;
+font-family:Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+flex-direction:column;
+}
+
+#adBox{
+width:300px;
+height:250px;
+background:#111;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:12px;
+margin-top:20px;
+}
+
+.skip{
+margin-top:25px;
+padding:10px 18px;
+background:#e50914;
+border:none;
+color:white;
+cursor:pointer;
+border-radius:8px;
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Advertisement</h1>
+<p>Please wait... Loading page</p>
+
+<div id="adBox">
+
+<script type="text/javascript">
+atOptions = {
+'key' : 'XXXXXXX',
+'format' : 'iframe',
+'height' : 250,
+'width' : 300,
+'params' : {}
+};
+</script>
+<script type="text/javascript" src="//www.topcreativeformat.com/XXXXXXX/invoke.js"></script>
+
+</div>
+
+<button class="skip" id="skipBtn" onclick="goNext()">Skip</button>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const nextPage = params.get("to");
+
+let time = 5;
+const btn = document.getElementById("skipBtn");
+
+const timer = setInterval(()=>{
+time--;
+if(time<=0){
+btn.style.display="block";
+clearInterval(timer);
+}
+},1000);
+
+function goNext(){
+window.location.href = nextPage;
+}
+</script>
+
+</body>
+</html>

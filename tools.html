@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multi Tools Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <header>
+
+<nav>
+<a href="index.html">Back To Home</a>
+</nav>
+</header>
+
+
+<h1 class="main-title">🔥 Ultimate Multi Tools</h1>
+
+<div class="tools-container">
+
+<!-- ===== TEXT TOOLS ===== -->
+<div class="tool-card" onclick="openTool('wordCounter')"><span>📝</span><h3>Word Counter</h3></div>
+<div class="tool-card" onclick="openTool('charCounter')"><span>🔠</span><h3>Character Counter</h3></div>
+<div class="tool-card" onclick="openTool('sentenceCounter')"><span>📄</span><h3>Sentence Counter</h3></div>
+<div class="tool-card" onclick="openTool('paragraphCounter')"><span>📑</span><h3>Paragraph Counter</h3></div>
+<div class="tool-card" onclick="openTool('reverseText')"><span>🔁</span><h3>Reverse Text</h3></div>
+<div class="tool-card" onclick="openTool('uppercase')"><span>🔡</span><h3>Uppercase</h3></div>
+<div class="tool-card" onclick="openTool('lowercase')"><span>🔠</span><h3>Lowercase</h3></div>
+<div class="tool-card" onclick="openTool('capitalize')"><span>✏️</span><h3>Capitalize</h3></div>
+<div class="tool-card" onclick="openTool('removeSpaces')"><span>🧹</span><h3>Remove Spaces</h3></div>
+<div class="tool-card" onclick="openTool('removeLines')"><span>📏</span><h3>Remove Line Breaks</h3></div>
+<div class="tool-card" onclick="openTool('sortText')"><span>🔤</span><h3>Sort Text</h3></div>
+<div class="tool-card" onclick="openTool('duplicateLines')"><span>📋</span><h3>Remove Duplicates</h3></div>
+<div class="tool-card" onclick="openTool('binaryConverter')"><span>💻</span><h3>Binary Converter</h3></div>
+<div class="tool-card" onclick="openTool('base64Encode')"><span>🔐</span><h3>Base64 Encode</h3></div>
+<div class="tool-card" onclick="openTool('base64Decode')"><span>🔓</span><h3>Base64 Decode</h3></div>
+
+<!-- ===== CALCULATORS ===== -->
+<div class="tool-card" onclick="openTool('calculator')"><span>🧮</span><h3>Calculator</h3></div>
+<div class="tool-card" onclick="openTool('bmi')"><span>⚖️</span><h3>BMI Calculator</h3></div>
+<div class="tool-card" onclick="openTool('age')"><span>🎂</span><h3>Age Calculator</h3></div>
+<div class="tool-card" onclick="openTool('emi')"><span>🏦</span><h3>EMI Calculator</h3></div>
+<div class="tool-card" onclick="openTool('gst')"><span>💰</span><h3>GST Calculator</h3></div>
+<div class="tool-card" onclick="openTool('discount')"><span>🏷️</span><h3>Discount Calculator</h3></div>
+<div class="tool-card" onclick="openTool('percentage')"><span>📊</span><h3>Percentage Calculator</h3></div>
+<div class="tool-card" onclick="openTool('loan')"><span>💳</span><h3>Loan Calculator</h3></div>
+<div class="tool-card" onclick="openTool('currency')"><span>💱</span><h3>Currency Convert</h3></div>
+<div class="tool-card" onclick="openTool('scientific')"><span>🔬</span><h3>Scientific Calc</h3></div>
+
+<!-- ===== IMAGE TOOLS ===== -->
+<div class="tool-card" onclick="openTool('imageResize')"><span>🖼️</span><h3>Image Resizer</h3></div>
+<div class="tool-card" onclick="openTool('imageRotate')"><span>🔄</span><h3>Image Rotate</h3></div>
+<div class="tool-card" onclick="openTool('jpgToPng')"><span>📸</span><h3>JPG → PNG</h3></div>
+<div class="tool-card" onclick="openTool('pngToJpg')"><span>🖌️</span><h3>PNG → JPG</h3></div>
+<div class="tool-card" onclick="openTool('grayscale')"><span>⚫</span><h3>Grayscale</h3></div>
+<div class="tool-card" onclick="openTool('imageCrop')"><span>✂️</span><h3>Image Crop</h3></div>
+<div class="tool-card" onclick="openTool('compress')"><span>📦</span><h3>Image Compress</h3></div>
+
+<!-- ===== PDF TOOLS ===== -->
+<div class="tool-card" onclick="openTool('textToPDF')"><span>📄</span><h3>Text to PDF</h3></div>
+<div class="tool-card" onclick="openTool('imageToPDF')"><span>🖼️</span><h3>Image to PDF</h3></div>
+<div class="tool-card" onclick="openTool('mergePDF')"><span>📚</span><h3>Merge PDF</h3></div>
+<div class="tool-card" onclick="openTool('splitPDF')"><span>📂</span><h3>Split PDF</h3></div>
+
+</div>
+
+<!-- MODAL -->
+<div id="toolModal" class="modal">
+    <div class="modal-box">
+        <span class="close-btn" onclick="closeTool()">✖</span>
+        <div id="toolContent"></div>
+    </div>
+</div>
+
+<!-- PDF Library -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<!-- jsPDF Library (PDF tools kosam compulsory) -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- Your Main Script -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
